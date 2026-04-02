@@ -1,0 +1,12 @@
+- [x] frame frame rate indepedent
+- [ ] proper spring force with spring damp
+- [ ] more iterations
+- [ ] adjustable bulges
+- [ ] stronger fallofs with "borders"
+- [ ] plasticity (adapting to constraints after a while) (but will eventually go back if allowed)
+
+- [ ] signed distance field for bulges
+
+- [ ] decide how this system will work with "the fluid world". Will this just be
+  transformation on the 3D world, or will it apply to the "fluid world" and
+  thought objects? How will it interact with a potential non screenspace fluid world
