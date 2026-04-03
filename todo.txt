@@ -1,7 +1,9 @@
 - [x] frame frame rate indepedent
+- [x] more iterations
+- [x] adjustable bulges
+- [ ] stronger constraints on edges. Adjust global contraint stiffness
 - [ ] proper spring force with spring damp
-- [ ] more iterations
-- [ ] adjustable bulges
+- [ ] actually deform image
 - [ ] stronger fallofs with "borders"
 - [ ] plasticity (adapting to constraints after a while) (but will eventually go back if allowed)
 
